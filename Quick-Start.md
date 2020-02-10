@@ -1,27 +1,11 @@
-## Установка Android Studio
-Установите [Android Studio](https://developer.android.com/studio/).
+## Настройка окружения
+Вам понадобится:
+* Oracle JDK
+* Node.js
+* React Native
+* Android Studio
 
-Открыть и установить Android SDK.
-
-Для виртуального устройства
-```
-sudo apt-get install qemu-kvm
-adduser `whoami` kvm
-```
-Разлогиниться и залогиниться обратно.
-
-Добавить новое виртуальное устройство в студии.
-
-Прописать пути в `$HOME/.bashrc`
-```
-export ANDROID_HOME=$HOME/Android/Sdk
-export PATH=$PATH:$ANDROID_HOME/tools
-export PATH=$PATH:$ANDROID_HOME/tools/bin
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-```
-
-## Установка Oracle JDK
+### Установка Oracle JDK
 Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
 
 Скопируйте скачанный архив в папку
@@ -43,7 +27,7 @@ sudo apt-get install oracle-java11-set-default-local
 ```
 
 При возникновении ошибок с установкой смотрите [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
-## Установка Node.js
+### Установка Node.js
 
 ```
 curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
@@ -51,9 +35,32 @@ sudo apt-get install -y nodejs
 ```
 В случае проблем с установкой смотрите [сюда](https://github.com/nodesource/distributions).
 
-## Установка React Native
+### Установка React Native
 ```
 npm install -g react-native-cli 
+```
+
+### Установка Android Studio
+Установите [Android Studio](https://developer.android.com/studio/).
+
+Открыть и установить Android SDK.
+
+Для виртуального устройства
+```
+sudo apt-get install qemu-kvm
+adduser `whoami` kvm
+```
+Разлогиниться и залогиниться обратно.
+
+Добавить новое виртуальное устройство в студии.
+
+Прописать пути в `$HOME/.bashrc`
+```
+export ANDROID_HOME=$HOME/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
 
 ## Запуск
