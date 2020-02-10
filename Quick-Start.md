@@ -42,7 +42,7 @@ sudo apt-get install oracle-java11-installer-local
 sudo apt-get install oracle-java11-set-default-local
 ```
 
-При возникновении ошибок с установкой сомтреть [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
+При возникновении ошибок с установкой смотрите [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
 ## Установка Node.js
 
 ```
@@ -54,6 +54,12 @@ sudo apt-get install -y nodejs
 ## Установка React Native
 ```
 npm install -g react-native-cli 
+```
+
+## Запуск
+```
+react-native start
+react-native run-android
 ```
 
 
