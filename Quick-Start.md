@@ -1,5 +1,6 @@
 Установите [Android Studio](https://developer.android.com/studio/).
 
+## Установка Oracle JDK
 Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
 
 Скопируйте скачанный архив в папку
@@ -21,6 +22,18 @@ sudo apt-get install oracle-java11-set-default-local
 ```
 
 При возникновении ошибок с установкой сомтреть [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
+## Установка Node.js
+
+```
+curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+В случае проблем с установкой смотрите [сюда](https://github.com/nodesource/distributions).
+
+## Установка React Native
+```
+npm install -g react-native-cli 
+```
 
 
 
