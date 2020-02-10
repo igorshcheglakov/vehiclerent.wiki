@@ -20,6 +20,8 @@ sudo apt-get install oracle-java11-installer-local
 sudo apt-get install oracle-java11-set-default-local
 ```
 
+При возникновении ошибок с установкой сомтреть [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
+
 
 
 
