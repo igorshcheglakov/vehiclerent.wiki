@@ -11,6 +11,13 @@ adduser `whoami` kvm
 
 Добавить новое виртуальное устройство в студии.
 
+Прописать пути в `$HOME/.bashrc`
+```
+export ANDROID_HOME=$HOME/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+```
+
 ## Установка Oracle JDK
 Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
 
