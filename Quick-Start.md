@@ -2,6 +2,13 @@
 
 Открыть и установить Android SDK.
 
+Для виртуального устройства
+```
+sudo apt-get install qemu-kvm
+adduser `whoami` kvm
+```
+Разлогиниться и залогиниться обратно.
+
 ## Установка Oracle JDK
 Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
 
