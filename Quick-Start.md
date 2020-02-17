@@ -1,6 +1,6 @@
 ## Настройка окружения
 Вам понадобится:
-* Oracle JDK
+* Open/Oracle JDK
 * Node.js
 * React Native
 * Android Studio
