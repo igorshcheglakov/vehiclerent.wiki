@@ -5,7 +5,17 @@
 * React Native
 * Android Studio
 
-### Установка Oracle JDK
+### Установка JDK
+Установите _Open JDK_ или _Oracle JDK_.
+
+#### Open JDK
+
+```
+sudo apt-get install openjdk-8-jdk
+echo "export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64" >> ~/.bashrc
+source ~/.bashrc
+```
+#### Oracle JDK
 Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
 
 Скопируйте скачанный архив в папку
