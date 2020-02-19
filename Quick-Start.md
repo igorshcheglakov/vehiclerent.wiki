@@ -1,42 +1,19 @@
 ## Настройка окружения
 Вам понадобится:
-* Open/Oracle JDK
+* OpenJDK
 * Node.js
 * React Native
 * Android Studio
 
-### Установка JDK
-Установите _Open JDK_ или _Oracle JDK_.
-
-#### Open JDK
-
+### Установка OpenJDK
 ```
 sudo apt-get install openjdk-8-jdk
+```
+Добавьте переменную окружения `JAVA_HOME` в `$HOME/.bashrc`
+```
 echo "export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64" >> ~/.bashrc
 source ~/.bashrc
 ```
-#### Oracle JDK
-Скачайте [Oracle JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Создайте учётную запись и скачайте архив `jdk-11.0.6_linux-x64_bin.tar.gz`.
-
-Скопируйте скачанный архив в папку
-```
-sudo mkdir -p /var/cache/oracle-jdk11-installer-local
-sudo cp jdk-11.0.6_linux-x64_bin.tar.gz /var/cache/oracle-jdk11-installer-local
-```
-
-Установите пакет
-```
-sudo apt-get purge oracle-java11-installer-local
-sudo add-apt-repository ppa:linuxuprising/java
-sudo apt-get update
-sudo apt-get install oracle-java11-installer-local
-```
-Установите Oracle JDK 11 по умолчанию
-```
-sudo apt-get install oracle-java11-set-default-local
-```
-
-При возникновении ошибок с установкой смотрите [сюда](https://launchpad.net/~linuxuprising/+archive/ubuntu/java).
 ### Установка Node.js
 
 ```
