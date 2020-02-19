@@ -2,7 +2,7 @@
 ### JavaScript
 * [Eloquent JavaScript](https://eloquentjavascript.net/Eloquent_JavaScript.pdf)
 ### React Native
-* Learning React Native. Building Native Mobile Apps with JavaScript
+* [Learning React Native. Building Native Mobile Apps with JavaScript](https://book.beginnerlibrary.com/download-learning-react-native-2nd-edition-pdf/)
 ### Node.Js
 * Get Programming with Node.js
 * RESTful Web API Design with Node.js
