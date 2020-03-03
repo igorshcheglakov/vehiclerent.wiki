@@ -1,9 +1,11 @@
-## Настройка окружения
+# Настройка окружения
 Вам понадобится:
 * OpenJDK
 * Node.js
 * React Native
 * Android Studio
+
+## Linux
 
 ### Установка OpenJDK
 ```
@@ -50,11 +52,27 @@ export PATH=$PATH:$ANDROID_HOME/emulator
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
 
-## Запуск
+## Windows
+### Установка Oracle JDK
+https://www.oracle.com/java/technologies/javase-jdk8-downloads.html
+### Установка Node.js
+https://nodejs.org/dist/v12.16.1/node-v12.16.1-x64.msi
+
+Поставить галочку _Automatically install the necessary tools_
+
+### Установка React Native
+https://github.com/Microsoft/react-native-windows#getting-started
+
+### Установка Android Studio
+Установите [Android Studio](https://developer.android.com/studio/).
+
+# Запуск
 ```
 react-native start
 react-native run-android
 ```
+
+
 
 
 
