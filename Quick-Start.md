@@ -68,6 +68,7 @@ https://github.com/Microsoft/react-native-windows#getting-started
 
 # Запуск
 ```
+npm install
 react-native start
 react-native run-android
 ```
